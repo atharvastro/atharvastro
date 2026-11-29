@@ -1,0 +1,33 @@
+name: Update stats
+
+on:
+  schedule:
+    - cron: "17 */12 * * *"   # twice a day
+  workflow_dispatch:           # allows a manual run from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate stat cards
+        env:
+          GH_USER: atharva049
+          HACKATIME_USER: atharva049   # change if your Hackatime username differs
+          HACKATIME_DAYS: "30"         # 0 = all time
+          GH_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+        run: python3 scripts/update_stats.py
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/github-stats.svg assets/hackatime.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update stats"
+            git push
+          fi
