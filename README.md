@@ -11,20 +11,17 @@
 Hello, world. I'm **Atharva Hegdekar**. I'm interested in the engineering behind space: how vehicles and satellites are designed, and the software and maths that make them work. Right now I'm exploring space-tech, JavaScript, aerospace engineering and scientific computing.
 
 ```text
-atharva049@earth:~$ whoami
+atharvastro@earth:~$ whoami
 Atharva Hegdekar
 
-atharva049@earth:~$ cat focus.txt
+atharvastro@earth:~$ cat focus.txt
 space-tech | javascript | aerospace engineering | scientific computing
 ```
 
 <br/>
 
-<img src="assets/divider-stack.svg" alt="02 // Tech stack" width="100%" />
 
 <div align="center">
-
-<img src="assets/tech-stack.svg" alt="Technologies and tools: JavaScript, Markdown, SVG, Git, GitHub, Hackatime" width="100%" />
 
 </div>
 
