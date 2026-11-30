@@ -20,7 +20,6 @@ space-tech | javascript | aerospace engineering | scientific computing
 
 <br/>
 
-
 <div align="center">
 
 </div>
