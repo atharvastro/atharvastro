@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="atharva049: space-tech, aerospace engineering and scientific computing" width="100%" />
+<img src="assets/header.svg" alt="Atharva Hegdekar: space-tech, aerospace engineering and scientific computing" width="100%" />
 
 </div>
 
@@ -8,11 +8,11 @@
 
 <img src="assets/divider-about.svg" alt="01 // About" width="100%" />
 
-Hello, world. I'm **atharva049**. I'm interested in the engineering behind space: how vehicles and satellites are designed, and the software and maths that make them work. Right now I'm exploring space-tech, JavaScript, aerospace engineering and scientific computing.
+Hello, world. I'm **Atharva Hegdekar**. I'm interested in the engineering behind space: how vehicles and satellites are designed, and the software and maths that make them work. Right now I'm exploring space-tech, JavaScript, aerospace engineering and scientific computing.
 
 ```text
 atharva049@earth:~$ whoami
-atharva049
+Atharva Hegdekar
 
 atharva049@earth:~$ cat focus.txt
 space-tech | javascript | aerospace engineering | scientific computing
