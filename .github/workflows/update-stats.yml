@@ -1,9 +1,10 @@
+
 name: Update stats
 
 on:
   schedule:
-    - cron: "17 */12 * * *"   # twice a day
-  workflow_dispatch:           # allows a manual run from the Actions tab
+    - cron: "17 */12 * * *"
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -17,8 +18,8 @@ jobs:
       - name: Generate stat cards
         env:
           GH_USER: atharvastro
-          HACKATIME_USER: hegdekaratharva   # change if your Hackatime username differs
-          HACKATIME_DAYS: "30"         # 0 = all time
+          HACKATIME_USER: hegdekaratharva
+          HACKATIME_DAYS: "30"
           GH_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
         run: python3 scripts/update_stats.py
 
