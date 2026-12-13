@@ -17,7 +17,7 @@ jobs:
       - name: Generate stat cards
         env:
           GH_USER: atharvastro
-          HACKATIME_USER: hegdekaratharva049   # change if your Hackatime username differs
+          HACKATIME_USER: hegdekaratharva   # change if your Hackatime username differs
           HACKATIME_DAYS: "30"         # 0 = all time
           GH_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
         run: python3 scripts/update_stats.py
